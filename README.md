@@ -1,5 +1,8 @@
 # Crypto ETL Pipeline
 
+<img width="1920" height="950" alt="image" src="https://github.com/user-attachments/assets/bcdc3ca1-fc52-4e83-b318-5c94367b7785" /><img width="1797" height="492" alt="image" src="https://github.com/user-attachments/assets/8f67ffdb-2fca-44ac-8f0a-6ec00b12d1e5" />
+
+
 A continuous background ETL pipeline, a real-time Streamlit dashboard frontend, and full multi-container Docker orchestration. This architecture keeps the heavy data-fetching logic entirely separate from the web dashboard server.
 
 ## Architecture
